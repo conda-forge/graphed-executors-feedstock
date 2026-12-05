@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.0.8"
+  version: "0.0.9"
 
 package:
   name: graphed-executors
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/graphed-executors/graphed_executors-${{ version }}.tar.gz
-  sha256: 1c8823417ba33cc48a343283dfcc3323ca320a40bab72d5bffd4e508ed441fef
+  sha256: a09c7023320a4f48a9c50564589e8c288687f52002f86f246ac6469a9e7dd8b9
 
 build:
   noarch: python
